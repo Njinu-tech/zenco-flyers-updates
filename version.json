@@ -1,0 +1,20 @@
+{
+ "version": "1.0.1",
+ "published": "2026-12-08T17:02:33.207Z",
+ "bundle": {
+  "file": "bundle-1.0.1.zip",
+  "size": 572768,
+  "sha256": "f2c11e843b6b84f752b696de5672bfc2e91111d6368af8c1ef45b3fafe9419f5",
+  "sig": "mT0PJ/8ghLqYkPLEGXC9bPP/LWtFI7w8gk3boew51YIQfBCVDd2iYLnyWpZV2r954BB+m3xxb0tayp38RIYseA=="
+ },
+ "android": {
+  "hash": "893060d3336d16ad5adcef25d2fbb912720bbacd132688cc18bed0ab5a4b7e86",
+  "minBuild": 1,
+  "version": "1.0.1",
+  "apk": "android/Zenco-Flyers-1.0.1.apk"
+ },
+ "windows": {
+  "hash": "9b8797c08ee2023f3c28c688df8831991d5677f5ee53348262412b6c6f1e0a80",
+  "minVersion": "1.0.1"
+ }
+}
